@@ -1,0 +1,14 @@
+# Build output
+StroiMaterialy/bin/
+StroiMaterialy/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
